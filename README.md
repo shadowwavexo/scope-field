@@ -1,2 +1,5 @@
 # scope-field
-Lightweight Supabase utilities and helpers (scope-field)
+
+Lightweight `Supabase` utilities maintained by @shadowwavexo.
+
+- Focus: Writing parsers, scrapers, and the tests that keep them honest.
